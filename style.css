@@ -1,0 +1,20 @@
+
+img{
+    width: 400px;
+}
+
+@keyframes arrow {
+    0% {left: 0; transform: scaleX(1);}
+    49.99% {left: 400px; transform: scaleX(1);}
+    50.01% {left: 400px; transform: scaleX(-1);}
+    100% {left: 0; transform: scaleX(-1);}
+}
+
+.arrow{
+    position: relative;
+    transform-origin: center;
+    animation-name: arrow;
+    animation-duration: 8s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
